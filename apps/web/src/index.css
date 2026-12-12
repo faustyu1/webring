@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0a0a;
+  --surface: #121212;
+  --surface-hover: #1a1a1a;
+  --border: #222222;
+  --border-strong: #303030;
+  --ink: #ededed;
+  --ink-secondary: #a3a3a3;
+  --ink-muted: #737373;
+
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-feature-settings: "liga" 1, "calt" 1;
+  color-scheme: dark;
+}
+
+@supports (font-variation-settings: normal) {
+  :root {
+    font-family: InterVariable, Inter, sans-serif;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem;
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+.wr-shell {
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.wr-header {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.wr-main {
+  padding: 2rem 0;
+}
+
+.wr-footer {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.875rem;
+}
+
+.wr-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  text-decoration: none;
+  transition: color 0.12s ease;
+}
+
+.wr-footer a:hover {
+  color: var(--ink);
+}
+
+.wr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.wr-btn:hover {
+  background: var(--surface-hover);
+  border-color: #454545;
+}
+
+.wr-btn-primary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #0a0a0a;
+}
+
+.wr-btn-primary:hover {
+  background: #d4d4d4;
+  border-color: #d4d4d4;
+}
+
+.wr-btn-sm {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+  border-radius: 5px;
+}
+
+.wr-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.12s ease;
+}
+
+.wr-input::placeholder {
+  color: #525252;
+}
+
+.wr-input:focus {
+  border-color: #737373;
+}
+
+@media (max-width: 42rem) {
+  body {
+    padding: 1.25rem 1rem;
+  }
+}

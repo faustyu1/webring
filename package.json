@@ -1,0 +1,17 @@
+{
+  "name": "webring",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun --filter '*' dev",
+    "dev:api": "bun --filter @webring/api dev",
+    "dev:web": "bun --filter @webring/web dev",
+    "build": "bun --filter @webring/web build",
+    "typecheck": "bun --filter '*' typecheck",
+    "test": "bun --filter @webring/api test",
+    "seed": "bun --filter @webring/api seed"
+  }
+}
